@@ -92,14 +92,14 @@ The best parameters were:
 
 Best cross-validation Macro F1:
 
-- 0.6644
+- 66.44%
 
 ## Results
 
 | Model | Test Accuracy | Macro F1 |
 |---|---:|---:|
-| Baseline SVM | 39.85% | 0.3904 |
-| Tuned SVM | 52.54% | 0.4844 |
+| Baseline SVM | 39.85% | 39.04% |
+| Tuned SVM | 52.54% | 48.44% |
 
 Hyperparameter tuning substantially improved overall classification performance.
 
